@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Segoe UI, Arial
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    min-height: 100vh;
+    padding: 20px
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px
+}
+
+.searchBox {
+    text-align: center;
+    margin: 20px
+}
+
+#search {
+    padding: 12px;
+    width: 300px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px
+}
+
+/* Profile Card */
+.card {
+    background: #1e293b;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    max-width: 700px;
+    margin: auto;
+    animation: fade .4s
+}
+
+.card img {
+    width: 120px;
+    border-radius: 50%
+}
+
+.stats {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px
+}
+
+.stats div {
+    background: #020617;
+    padding: 8px 12px;
+    border-radius: 8px
+}
+
+.repos {
+    max-width: 900px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px
+}
+
+.repo {
+    background: #1e293b;
+    padding: 12px;
+    border-radius: 10px;
+    transition: .2s
+}
+
+.repo:hover {
+    transform: translateY(-4px)
+}
+
+.lang {
+    background: #3b82f6;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 12px
+}
+
+.error {
+    text-align: center;
+    color: #ef4444;
+    margin-top: 20px
+}
+
+.hidden {
+    display: none
+}
+
+.dark body {
+    background: #f3f4f6;
+    color: #111
+}
+
+.dark .card,
+.dark .repo {
+    background: white;
+    color: black
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(10px)
+    }
+
+    to {
+        opacity: 1
+    }
+}
